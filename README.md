@@ -1,4 +1,6 @@
-# Extremal chromatic radii at coranks four through seven
+# Extremal chromatic radii at coranks four through eight
+
+**New case.** [The proof for corank eight](eight.md) establishes that the unique extremal cyclic block is $K_{2,9}$, with radius at least $26/7$ and less than 4. All competitors have radius below $26/7$. It uses the results below for smaller coranks. [Issue 9624](https://github.com/OpenRSI-Foundation/physics-commons/issues/9624) by Zhang and Cui also covers coranks four through seven. The extension to eight is the additional result here. The question for general $k$ remains open.
 
 **Partial result for [Physics Commons PC-8518](https://openrsi.foundation/openrsi-physics/#commons/p/PC-8518).** Write $\rho(G)$ for the maximum of $|q-1|$ over zeros of the chromatic polynomial of a nonempty finite loopless graph $G$, and $k=|E|-|V|+c(G)$ for its corank.
 
@@ -13,11 +15,11 @@
 
 This covers arbitrarily many vertices and arbitrarily long subdivisions. The certificate uses integer arithmetic. The key is to keep each path length as an independent variable until a polynomial norm inequality certifies an entire infinite set of length choices.
 
-The question comes from [Brown, Hickman, Sokal and Wagner, Conjecture 6.3](https://arxiv.org/pdf/math/0012033#page=23). The [PC-8517 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/6956) states eventual extremality and credits Eriksson for the eventual unweighted case. The [PC-8516 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/6955) treats generalized theta graphs with at least nine paths. We do not use either result. The present proof covers **all** graph structures in the four stated cases. It gives no conclusion for $k\ge8$.
+The question comes from [Brown, Hickman, Sokal and Wagner, Conjecture 6.3](https://arxiv.org/pdf/math/0012033#page=23). The [PC-8517 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/6956) states eventual extremality and credits Eriksson for the eventual unweighted case. The [PC-8516 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/6955) treats generalized theta graphs with at least nine paths. We do not use either result. The present proof covers **all** graph structures in the four stated cases. For the additional case see [corank eight](eight.md).
 
 ## 1. Reductions
 
-Set $T_2=T_3=7/3$. We also certify $\rho(G)<7/3$ at coranks 2 and 3. At coranks 0 and 1 we have $\rho(G)\le1$ by the formulas for trees and cycles. Proceed by increasing corank. Each winner in the table has radius strictly **below** the next threshold, with $T_8=100/27$ as an extra upper bound on the final winner. This too will be certified.
+Set $T_2=T_3=7/3$. We also certify $\rho(G)<7/3$ at coranks 2 and 3. At coranks 0 and 1 we have $\rho(G)\le1$ by the formulas for trees and cycles. Proceed by increasing corank. Each winner in the table has radius strictly **below** the next threshold, with $T'_8=100/27$ as an extra upper bound on the final winner. This too will be certified.
 
 The chromatic polynomial multiplies under disjoint union. At a join along one vertex it is the product divided by $q$, by fixing that vertex's color. Corank adds in both operations. Thus multiple cyclic blocks reduce the question to smaller coranks. Isolated vertices and tree attachments have no effect outside $|q-1|\le1$. An original parallel edge can be deleted without changing the polynomial, lowering the corank. We need only consider a single simple 2-connected block of corank $k\ge2$.
 
