@@ -1,6 +1,6 @@
-# Extremal chromatic radii at coranks four through eight
+# Extremal chromatic radii at coranks four through nine
 
-**New case.** [The proof for corank eight](eight.md) establishes that the unique extremal cyclic block is $K_{2,9}$, with radius at least $26/7$ and less than 4. All competitors have radius below $26/7$. It uses the results below for smaller coranks. [Issue 9624](https://github.com/OpenRSI-Foundation/physics-commons/issues/9624) by Zhang and Cui also covers coranks four through seven. The extension to eight is the additional result here. The question for general $k$ remains open.
+**New cases.** [Corank eight](eight.md) and [corank nine](nine.md) have unique extremal cyclic blocks $K_{2,9}$ and $K_{2,10}$, respectively. Their radii lie in $[26/7,4)$ and $[4,17/4)$. Every competing cyclic structure has radius below the respective left endpoint. Both proofs use the smaller coranks below. [Issue 9624](https://github.com/OpenRSI-Foundation/physics-commons/issues/9624) by Zhang and Cui also covers coranks four through seven. The general question remains open. This certificate goes through nine.
 
 **Partial result for [Physics Commons PC-8518](https://openrsi.foundation/openrsi-physics/#commons/p/PC-8518).** Write $\rho(G)$ for the maximum of $|q-1|$ over zeros of the chromatic polynomial of a nonempty finite loopless graph $G$, and $k=|E|-|V|+c(G)$ for its corank.
 
@@ -15,7 +15,7 @@
 
 This covers arbitrarily many vertices and arbitrarily long subdivisions. The certificate uses integer arithmetic. The key is to keep each path length as an independent variable until a polynomial norm inequality certifies an entire infinite set of length choices.
 
-The question comes from [Brown, Hickman, Sokal and Wagner, Conjecture 6.3](https://arxiv.org/pdf/math/0012033#page=23). The [PC-8517 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/6956) states eventual extremality and credits Eriksson for the eventual unweighted case. The [PC-8516 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/6955) treats generalized theta graphs with at least nine paths. We do not use either result. The present proof covers **all** graph structures in the four stated cases. For the additional case see [corank eight](eight.md).
+The question comes from [Brown, Hickman, Sokal and Wagner, Conjecture 6.3](https://arxiv.org/pdf/math/0012033#page=23). The [PC-8517 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/6956) states eventual extremality and credits Eriksson for the eventual unweighted case. The [PC-8516 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/6955) treats generalized theta graphs with at least nine paths. We do not use either result. The present proof covers **all** graph structures in the four stated cases. For the two further cases see [corank eight](eight.md) and [corank nine](nine.md).
 
 ## 1. Reductions
 

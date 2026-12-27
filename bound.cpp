@@ -10,7 +10,11 @@ using U = uint64_t;
 using Wide = __uint128_t;
 constexpr U unit = U(1) << 36;
 constexpr U cap = U(1) << 54;
-constexpr int a=27, b=100;
+#ifdef CORANK_NINE
+constexpr int a=1, b=4, k=9;
+#else
+constexpr int a=27, b=100, k=8;
+#endif
 static U power_r[49];
 
 static U upper(U x, U y) {
@@ -79,14 +83,14 @@ int main() {
     while(getline(cin,s)) {
         istringstream row(s);
         int n,e;
-        if(!(row>>n) || n<2 || n>14) throw invalid_argument("n");
+        if(!(row>>n) || n<2 || n>2*k-2) throw invalid_argument("n");
         Graph g{};
         while(row>>e) {
             int x=e/16,y=e%16;
-            if(g.m==21||x<0||x>=y||y>=n) throw invalid_argument("edge");
+            if(g.m==3*k-3||x<0||x>=y||y>=n) throw invalid_argument("edge");
             g.e[g.m++]={x,y,1};
         }
-        if(!row.eof() || g.m-n+1!=8) throw invalid_argument("corank");
+        if(!row.eof() || g.m-n+1!=k) throw invalid_argument("corank");
         for(int i=0;i<g.m;++i) for(int j=0;j<i;++j)
             if(g.e[i].u==g.e[j].u && g.e[i].v==g.e[j].v)
                 g.e[i].len=g.e[j].len=2;
